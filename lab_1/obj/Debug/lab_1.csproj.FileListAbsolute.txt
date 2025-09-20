@@ -1,0 +1,16 @@
+G:\3 cource\RPM\lab1\lab_1\bin\Debug\lab_1.exe.config
+G:\3 cource\RPM\lab1\lab_1\bin\Debug\lab_1.exe
+G:\3 cource\RPM\lab1\lab_1\bin\Debug\lab_1.pdb
+G:\3 cource\RPM\lab1\lab_1\obj\Debug\lab_1.csproj.AssemblyReference.cache
+G:\3 cource\RPM\lab1\lab_1\obj\Debug\MainWindow.g.cs
+G:\3 cource\RPM\lab1\lab_1\obj\Debug\App.g.cs
+G:\3 cource\RPM\lab1\lab_1\obj\Debug\lab_1_MarkupCompile.cache
+G:\3 cource\RPM\lab1\lab_1\obj\Debug\lab_1_MarkupCompile.lref
+G:\3 cource\RPM\lab1\lab_1\obj\Debug\MainWindow.baml
+G:\3 cource\RPM\lab1\lab_1\obj\Debug\lab_1.g.resources
+G:\3 cource\RPM\lab1\lab_1\obj\Debug\lab_1.Properties.Resources.resources
+G:\3 cource\RPM\lab1\lab_1\obj\Debug\lab_1.csproj.GenerateResource.cache
+G:\3 cource\RPM\lab1\lab_1\obj\Debug\lab_1.csproj.CoreCompileInputs.cache
+G:\3 cource\RPM\lab1\lab_1\obj\Debug\lab_1.exe
+G:\3 cource\RPM\lab1\lab_1\obj\Debug\lab_1.pdb
+G:\3 cource\RPM\lab1\lab_1\obj\Debug\lab_1.exe.config
